@@ -1,3 +1,14 @@
+# memetrench.fun — Solana Anchor Smart Contract (Devnet)
+
+Public source repository for the unified **memetrench** Anchor 0.30.1 program powering [memetrench.fun](https://www.memetrench.fun) — the Memecoin Football League, 1v1 Combat Arena & 8-Lap Grand Prix on Solana.
+
+- **Founder:** UI MUH'D
+- **Website:** https://www.memetrench.fun
+- **Program ID (Devnet):** `CinVB1zuZD1YqDkPSyGR6Whve5w4mxqoL4PKt9SxwqSz`
+- **Source Path:** `programs/memetrench`
+
+> **Status:** Devnet only — not audited yet.
+
 # memetrench.fun — Solana Anchor Smart Contract Workspace
 
 This workspace implements the isolated, on-platform Solana smart-contract architecture defined in `../memetrench_pool_blueprint.md`.
