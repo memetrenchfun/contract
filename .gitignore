@@ -1,0 +1,11 @@
+target/
+*.keypair
+*.wallet
+wallet.json
+id.json
+.env
+.env.*
+node_modules/
+test-ledger/
+.anchor/
+.DS_Store
